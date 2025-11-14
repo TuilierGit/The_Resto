@@ -1,0 +1,73 @@
+footer {
+  background: url(../img/bg-footer.jpg) top/cover;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  @media screen and (max-width: $screen-width-2) {
+    background: $bg-color;
+    grid-template-columns: 1fr;
+
+    .left {
+      display: none;
+    }
+  }
+
+  .left,
+  .right {
+    padding: 100px 70px;
+  }
+
+  .left {
+    margin: 0 0 0 27%;
+    .before {
+      font-size: 3rem;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 40px;
+      color: $color-2;
+    }
+  }
+
+  .right {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+
+    h4 {
+      text-transform: uppercase;
+      padding: 0 0 20px;
+    }
+
+    .newsletter {
+      form {
+        input {
+          border: solid 1px rgba($color-1, 0.25);
+          background: transparent;
+          padding: 10px 20px;
+          font-size: 1rem;
+          color: $white;
+        }
+      }
+    }
+
+    .sn {
+      display: flex;
+      div {
+        display: flex;
+        padding-left: 35px;
+        gap: 35px;
+        i {
+          cursor: pointer;
+          color: $color-2;
+          opacity: 0.5;
+          transition: 0.2s;
+        }
+        i:hover {
+          opacity: 1;
+          color: #a67245;
+        }
+      }
+    }
+  }
+}

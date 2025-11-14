@@ -1,0 +1,36 @@
+.food-item {
+  color: $bg-color;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: dashed 1px $color-2;
+  padding: 40px 0;
+  margin: 0 25px;
+  .item {
+    display: flex;
+    align-items: center;
+
+    .pic {
+      img {
+        border-radius: 150px;
+        height: 100px;
+      }
+    }
+    .description {
+      padding: 0 0 0 15px;
+      max-width: 250px;
+
+      h4 {
+        text-transform: uppercase;
+      }
+      p {
+        font-size: 1.3rem;
+      }
+    }
+  }
+  .price {
+    font-size: 1.3rem;
+    color: $color-1;
+    font-weight: bold;
+  }
+}

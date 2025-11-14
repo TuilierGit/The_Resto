@@ -1,0 +1,447 @@
+.discover-part {
+  background: $white;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  @media screen and (max-width: $screen-width-2) {
+    grid-template-columns: 1fr;
+  }
+
+  p,
+  h3 {
+    color: $black;
+  }
+
+  .left {
+    margin: 17px;
+    border: dashed 1px $color-1;
+    @include centerChild;
+    flex-direction: column;
+    text-align: center;
+
+    .title {
+      padding: 60px 0 25px;
+    }
+
+    .text {
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      padding: 40px 15px;
+    }
+  }
+
+  .right {
+    background: url(../img/store-01.jpg) center/cover;
+  }
+}
+
+.food-part {
+  .food-header {
+    @include centerChild;
+    flex-direction: column;
+    .title {
+      padding: 80px 0 30px;
+    }
+  }
+
+  .food-container {
+    background: url(../img/bg-menu-01.jpg) bottom no-repeat;
+    padding: 0 0 150px;
+
+    .food-list {
+      @include centerChild;
+      ul {
+        display: flex;
+        justify-content: space-around;
+        width: 100%;
+        max-width: 1000px;
+        padding: 25px 0 35px;
+        li {
+          font-size: 1.3rem;
+          border-bottom: solid 1px $white;
+          padding: 10px 0;
+          cursor: pointer;
+        }
+      }
+    }
+    .food-body {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr 1fr;
+      background: $white;
+      border-top: solid 5px $color-1;
+      margin: 0 auto;
+      max-width: 1000px;
+      padding: 15px 0;
+
+      @media screen and (max-width: $screen-width-1) {
+        margin: 0 4%;
+      }
+
+      @media screen and (max-width: $screen-width-2) {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+      }
+    }
+  }
+}
+
+.reservation-part {
+  margin: 150px auto;
+  display: flex;
+  justify-content: center;
+
+  .card {
+    width: 100%;
+    max-width: 1310px;
+    display: grid;
+    grid-template-columns: 3.93fr 9.17fr;
+    margin: 0 5%;
+
+    @media screen and (min-width: calc($screen-width-1 + 1px)) {
+      .left {
+        max-width: 393px;
+      }
+      .right {
+        max-width: 917px;
+      }
+    }
+
+    @media screen and (max-width: $screen-width-1) {
+      grid-template-columns: 1fr;
+      .left,
+      .right {
+        width: 100%;
+      }
+
+      .right {
+        padding: 50px 0;
+      }
+    }
+
+    .left {
+      background: $black;
+      .container {
+        margin: 30px;
+        padding: 30px;
+        border: dashed 1px $color-2;
+        text-align: center;
+
+        .title {
+          padding: 15px 0 35px;
+        }
+      }
+      .description {
+        h4 {
+          color: $color-1;
+          font-size: 1.3rem;
+          text-transform: uppercase;
+          padding: 45px 0 15px;
+        }
+      }
+    }
+    .right {
+      @include centerChild;
+      text-align: center;
+      background: $white;
+      color: $black;
+
+      .container {
+        @media screen and (max-width: $screen-width-2) {
+          width: 80%;
+        }
+      }
+
+      .title {
+        padding: 15px 0 35px;
+      }
+      .pic {
+        padding: 0 0 30px;
+        img {
+          height: 30px;
+        }
+      }
+    }
+  }
+}
+
+.event-part {
+  .header {
+    @include centerChild;
+    flex-direction: column;
+
+    h2 {
+      font-size: 2.5rem;
+      padding: 0 0 35px;
+    }
+
+    .pic {
+      padding: 0 0 35px;
+    }
+  }
+
+  .event-container {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+      "e1 e3"
+      "e2 e3";
+    gap: 20px;
+    margin: 0 19%;
+
+    @media screen and (max-width: $screen-width-0) {
+      margin: 0 10%;
+      grid-template-areas:
+        "e1 e1"
+        "e2 e2"
+        "e3 e3";
+    }
+
+    @media screen and (max-width: $screen-width-2) {
+      margin: 0 auto;
+    }
+
+    .event-item {
+      @media screen and (max-width: $screen-width-2) {
+        margin: 0 10%;
+      }
+
+      .item-container {
+        background: $white;
+        color: $bg-color;
+        display: grid;
+        grid-template-columns: 2fr 3fr;
+        height: 100%;
+
+        @media screen and (max-width: $screen-width-2) {
+          grid-template-columns: 20% 80%;
+        }
+
+        .pic {
+          height: 100%;
+          @include centerChild;
+          .item-date {
+            width: 106px;
+            height: 106px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            background: $bg-color;
+            color: $white;
+
+            @media screen and (max-width: $screen-width-2) {
+              width: 60%;
+            }
+
+            .day {
+              font-size: 2rem;
+            }
+          }
+        }
+
+        .description {
+          padding: 20px;
+          h3 {
+            padding: 25px 0 0;
+            font-size: 1.5rem;
+            text-transform: none;
+            font-family: $font-3;
+            letter-spacing: 3px;
+            font-weight: 300;
+
+            @media screen and (max-width: $screen-width-0) {
+              padding: 0;
+            }
+
+            @media screen and (max-width: $screen-width-2) {
+              font-size: 1rem;
+            }
+          }
+
+          ul {
+            display: flex;
+            gap: 10px;
+            padding: 30px 0;
+
+            @media screen and (max-width: $screen-width-2) {
+              flex-direction: column;
+            }
+
+            li {
+              color: $color-2;
+              font-size: 1.1rem;
+            }
+          }
+
+          button {
+            border: none;
+            font-size: 1rem;
+          }
+        }
+      }
+    }
+
+    #event-1 .pic,
+    #event-2 .pic {
+      width: 285px;
+      // height: 235px;
+    }
+
+    #event-1 .pic {
+      background: url(../img/event-01.jpg) center/cover;
+    }
+
+    #event-2 .pic {
+      background: url(../img/event-02.jpg) center/cover;
+    }
+
+    @media screen and (min-width: calc($screen-width-0 + 1px)) {
+      #event-3 {
+        background: url(../img/event-03.jpg) center/cover;
+        text-align: center;
+
+        .item-container {
+          margin: 20px;
+          // height: 100%;
+          // max-height: 435px;
+          max-height: 90%;
+
+          background: $white;
+          display: flex;
+          flex-direction: column;
+
+          ul {
+            justify-content: center;
+          }
+
+          button {
+            background: transparent;
+            padding: 70px 0 0;
+          }
+        }
+      }
+    }
+
+    @media screen and (max-width: $screen-width-0) {
+      #event-3 .pic {
+        background: url(../img/event-03.jpg) center/cover;
+        width: 285px;
+        // height: 235px;
+      }
+    }
+
+    @media screen and (max-width: $screen-width-2) {
+      #event-1 .pic,
+      #event-2 .pic,
+      #event-3 .pic {
+        width: 100%;
+        // height: 235px;
+      }
+    }
+
+    #event-1 {
+      grid-area: e1;
+    }
+
+    #event-2 {
+      grid-area: e2;
+    }
+
+    #event-3 {
+      grid-area: e3;
+    }
+  }
+}
+
+.opinion {
+  position: relative;
+  padding: 200px 17% 300px;
+  background: url(../img/gmap.jpg) no-repeat 0 150px;
+
+  @media screen and (max-width: $screen-width-1) {
+    padding: 200px 10% 300px;
+  }
+
+  @media screen and (max-width: $screen-width-2) {
+    padding: 200px 5% 300px;
+    background: url(../img/gmap.jpg) bottom no-repeat;
+  }
+
+  &::before {
+    content: "";
+    background: $bg-color;
+    width: 100%;
+    height: 480px;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .content {
+    position: relative;
+    .signature-pic {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      left: 50%;
+      top: 0;
+      img {
+        height: 80px;
+        border-radius: 150px;
+      }
+    }
+    padding: 70px 100px;
+    text-align: center;
+    color: $bg-color;
+    background: $white;
+
+    @media screen and (max-width: $screen-width-2) {
+      padding: 70px 50px;
+    }
+
+    .text {
+      padding: 25px 0;
+      font-size: 1.2rem;
+      line-height: 40px;
+      position: relative;
+    }
+
+    .text::before,
+    .text::after {
+      content: "“";
+      position: absolute;
+      font-size: 2rem;
+      font-family: initial;
+      font-weight: bold;
+    }
+
+    .text::before {
+      content: "“";
+
+      left: -12px;
+    }
+    .text::after {
+      content: "“";
+
+      transform: rotate(180deg);
+      bottom: 45px;
+    }
+
+    .signature {
+      .signature-name {
+        font-family: $font-3;
+        font-weight: 100;
+        font-size: 2rem;
+        padding: 0 0 15px;
+      }
+      .signature-job {
+        font-size: 1rem;
+        font-weight: 100;
+
+        color: $color-1;
+      }
+    }
+  }
+}

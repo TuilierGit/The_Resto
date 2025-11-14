@@ -1,0 +1,77 @@
+$bg-color: #21201e;
+
+$color-1: #a67245;
+$color-2: #b6b6b6;
+
+$white: #eeeeee;
+$black: #000000;
+
+$screen-width-0: 1470px;
+$screen-width-1: 1080px;
+$screen-width-2: 850px;
+
+////////////////////////////////////////////////
+@font-face {
+  font-family: "Allura Regular";
+  src: url(../fonts/Allura-Regular.ttf);
+}
+$font-1: "Allura Regular";
+
+@font-face {
+  font-family: "Poppins Medium";
+  src: url(../fonts/Poppins-Medium.ttf);
+}
+$font-2: "Poppins Medium";
+
+@font-face {
+  font-family: "Roboto Light";
+  src: url(../fonts/Roboto-Light.ttf);
+}
+$font-3: "Roboto Light";
+
+////////////////////////////////////////////////
+
+@mixin centerChild {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin centerAbsolute {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+////////////////////////////////////////////////
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+*::selection {
+  background: $color-1;
+  color: #000000;
+}
+
+body {
+  background: $bg-color;
+  color: $white;
+  font-size: 1rem;
+  font-family: $font-3;
+}
+
+h1,
+h2,
+h3 {
+  text-transform: uppercase;
+  font-family: $font-2;
+}
+
+.before {
+  font-family: $font-1;
+  color: $color-1;
+}

@@ -1,0 +1,59 @@
+.form {
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+
+    @media screen and (max-width: $screen-width-0) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media screen and (max-width: $screen-width-2) {
+      grid-template-columns: 1fr;
+    }
+
+    input,
+    select {
+      cursor: pointer;
+      appearance: none;
+      border: none;
+      border-bottom: solid 1px $color-2;
+      background: transparent;
+      padding: 15px 10px;
+      font-family: $font-3;
+      font-size: 1.1rem;
+    }
+
+    .select-wrapper {
+      display: flex;
+      position: relative;
+      i {
+        position: absolute;
+        top: 20px;
+        z-index: 10000;
+        // left: 215px;
+        right: 12px;
+      }
+
+      select {
+        width: 100%;
+
+        option {
+          color: $black;
+        }
+      }
+    }
+  }
+
+  button {
+    background: $bg-color;
+    border-radius: 150px;
+    color: $white;
+    padding: 15px 45px;
+    border: none;
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+    font-family: $font-2;
+    margin-top: 55px;
+  }
+}

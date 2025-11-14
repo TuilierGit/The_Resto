@@ -1,0 +1,22 @@
+.signature {
+  padding: 0 0 40px;
+  .signature-pic {
+    img {
+      height: 90px;
+      border-radius: 150px;
+    }
+  }
+
+  p.signature-name {
+    font-weight: bold;
+    font-size: 1.25rem;
+    padding-bottom: 0;
+  }
+  p.signature-job {
+    padding: 5px 0 0;
+    text-transform: uppercase;
+    color: $color-2;
+    font-weight: bold;
+    font-size: 0.8rem;
+  }
+}
